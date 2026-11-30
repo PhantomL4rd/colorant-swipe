@@ -17,7 +17,7 @@
     "test:engine": "tsx src/lib/engine.check.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.14",
+    "@biomejs/biome": "^2.6.9",
     "@lucide/svelte": "^1.81.0",
     "@sveltejs/adapter-static": "^3.0.10",
     "@sveltejs/kit": "^2.70.3",
