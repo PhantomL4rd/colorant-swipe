@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
-    "@lucide/svelte": "^1.86.0",
+    "@lucide/svelte": "^1.89.0",
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^2.70.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
