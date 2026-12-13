@@ -7,10 +7,10 @@
     "sync:dyes": "node scripts/sync-dyes.mjs",
     "test:dyes": "node --test scripts/sync-dyes.test.mjs",
     "dev": "vite dev",
-    "build": "bun install --frozen-lockfile && vite build",
+    "build": "bun install --frozen-lockfile && bun run check && vite build",
     "preview": "vite preview",
     "prepare": "svelte-kit sync || echo ''",
-    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check": "svelte-kit sync && svelte-check --tsgo --tsconfig ./tsconfig.json",
     "lint": "biome lint .",
     "format:fix": "biome format --write .",
     "fix": "biome check --write .",
@@ -28,7 +28,8 @@
     "svelte-check": "^4.7.9",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "typescript": "~6.0.3",
+    "@typescript/native": "npm:typescript@7.0.2",
     "vite": "^7.3.8"
   },
   "dependencies": {
