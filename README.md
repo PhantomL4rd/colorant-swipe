@@ -40,3 +40,9 @@ bun run build        # 静的ビルド
 - 新しい染料は `dye_xivapi_<Stain行ID>` として追加します。カテゴリはShadeから、metallicタグは英語名から生成します。入手元・Lodestoneリンク・vividタグはAPIから推測せず、必要に応じて対応表に追記してください。既存のカテゴリ・タグは維持します。
 - 季節別おすすめ・伝統色との対応など、編集方針を含む派生データの再生成は別作業です。
 - 3リポジトリの取得スクリプトとテストは同じ仕様を保ち、変更時は合わせて更新してください。
+
+## TypeScript の型検査
+
+`bun run check` は `svelte-check --tsgo` で Svelte ファイルを検査します。svelte-check 4.7.9 が読み込む JavaScript API には TypeScript 6 を使い、型検査用の TypeScript 7 は `@typescript/native` の別名でインストールします。ビルド前にも同じ検査を実行します。
+
+削除済みの Svelte ファイルの診断が残る場合は、生成キャッシュ `.svelte-kit/.svelte-check` を退避してから再実行してください。
