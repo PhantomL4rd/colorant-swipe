@@ -30,7 +30,7 @@
     "tsx": "^4.23.15",
     "typescript": "~6.0.3",
     "@typescript/native": "npm:typescript@7.0.2",
-    "vite": "^7.3.8"
+    "vite": "^8.4.4"
   },
   "dependencies": {
     "mode-watcher": "^1.1.0",
