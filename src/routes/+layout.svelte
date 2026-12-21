@@ -3,9 +3,9 @@ import '../app.css';
 import { ArrowLeftRight } from '@lucide/svelte';
 import { ModeWatcher } from 'mode-watcher';
 import { resolve } from '$app/paths';
-import LanguageSwitcher from '$lib/components/ui/LanguageSwitcher.svelte';
-import SideDrawer from '$lib/components/ui/SideDrawer.svelte';
-import { t } from '$lib/translations';
+import LanguageSwitcher from '#lib/components/ui/LanguageSwitcher.svelte';
+import SideDrawer from '#lib/components/ui/SideDrawer.svelte';
+import { t } from '#lib/translations/index.js';
 
 const { children } = $props();
 </script>

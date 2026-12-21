@@ -1,7 +1,7 @@
 <script lang="ts">
 import { FileText, Home, Info, Menu, MessageCircle, VenetianMask, X } from '@lucide/svelte';
 import { resolve } from '$app/paths';
-import { t } from '$lib/translations';
+import { t } from '#lib/translations/index.js';
 
 let isOpen = $state(false);
 

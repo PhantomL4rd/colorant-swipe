@@ -2,7 +2,7 @@
 
 import type { Config } from 'sveltekit-i18n';
 import i18n from 'sveltekit-i18n';
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 
 export const SUPPORTED_LOCALES = ['en', 'ja'] as const;
 export type Locale = (typeof SUPPORTED_LOCALES)[number];

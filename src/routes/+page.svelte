@@ -10,7 +10,7 @@ import {
 } from '@lucide/svelte';
 import { onMount } from 'svelte';
 import { Spring } from 'svelte/motion';
-import { dyeStore, loadDyes } from '$lib/dyes';
+import { dyeStore, loadDyes } from '#lib/dyes.js';
 import {
   diversify,
   emptyPref,
@@ -23,10 +23,10 @@ import {
   selectRepresentatives,
   summarizePref,
   updatePref,
-} from '$lib/engine';
-import { shareResult } from '$lib/share-image';
-import { t } from '$lib/translations';
-import type { Dye } from '$lib/types';
+} from '#lib/engine.js';
+import { shareResult } from '#lib/share-image.js';
+import { t } from '#lib/translations/index.js';
+import type { Dye } from '#lib/types.js';
 
 const PICKER_URL = 'https://colorant-picker.pl4rd.com/';
 const SITE_URL = 'https://colorant-swipe.pl4rd.com';
