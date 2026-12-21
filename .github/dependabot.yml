@@ -5,8 +5,21 @@ updates:
     schedule:
       interval: "weekly"
       day: "saturday"
+    groups:
+      minor-and-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      security:
+        applies-to: "security-updates"
+        patterns: ["*"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
       day: "saturday"
+    groups:
+      actions:
+        patterns: ["*"]
+      security:
+        applies-to: "security-updates"
+        patterns: ["*"]
