@@ -7,7 +7,7 @@ import {
   SUPPORTED_LOCALES,
   setLocale,
   t,
-} from '$lib/translations';
+} from '#lib/translations/index.js';
 
 // ponytail: bits-ui DropdownMenu の代わりに自前トグル + click-outside。
 // 1ボタン2項目のためにshadcn一式入れるのは過剰。
