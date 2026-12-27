@@ -1,5 +1,4 @@
-// picker と同じ sveltekit-i18n 構成。swipe は common と dye の2キーのみ。
-
+import stores from '@sveltekit-i18n/extension-stores';
 import type { Config } from 'sveltekit-i18n';
 import i18n from 'sveltekit-i18n';
 import { browser } from '$app/env';
@@ -55,28 +54,28 @@ const config: Config = {
   loaders: [
     {
       locale: 'en',
-      key: 'common',
+      namespace: 'common',
       loader: async () => (await import('./en/common.json')).default,
     },
     {
       locale: 'ja',
-      key: 'common',
+      namespace: 'common',
       loader: async () => (await import('./ja/common.json')).default,
     },
     {
       locale: 'en',
-      key: 'dye',
+      namespace: 'dye',
       loader: async () => (await import('./en/dye.json')).default,
     },
     {
       locale: 'ja',
-      key: 'dye',
+      namespace: 'dye',
       loader: async () => (await import('./ja/dye.json')).default,
     },
   ],
 };
 
-const { t, locale, locales, loading, loadTranslations: i18nLoadTranslations } = new i18n(config);
+const { t, locale, locales, loading, loadTranslations: i18nLoadTranslations } = stores(new i18n(config));
 
 export { loading, locale, locales, t };
 
